@@ -32,7 +32,7 @@ let package = Package(
         .target(
             name: "Resourcename",
             dependencies: ["ResourcenameMacros"],
-            path: "swift/Sources/Resourcename"
+            path: "swift/Sources/ResourceName"
         ),
         // Runnable demos with struct fields: `swift run ResourcenameExamples`.
         .executableTarget(
@@ -43,7 +43,7 @@ let package = Package(
         .testTarget(
             name: "ResourcenameTests",
             dependencies: ["Resourcename"],
-            path: "swift/Tests/ResourcenameTests"
+            path: "swift/Tests/ResourceNameTests"
         ),
     ],
     swiftLanguageModes: [.v6]

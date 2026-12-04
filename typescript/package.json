@@ -32,7 +32,9 @@
 	},
 	"files": [
 		"dist",
-		"README.md"
+		"README.md",
+		"LICENSE",
+		"NOTICE"
 	],
 	"publishConfig": {
 		"registry": "https://npm.pkg.github.com"
@@ -44,6 +46,7 @@
 	"scripts": {
 		"prebuild": "rm -rf dist",
 		"build": "tsc -p tsconfig.build.json",
+		"prepack": "cp ../LICENSE ../NOTICE .",
 		"prepublishOnly": "npm run build",
 		"check": "tsc --noEmit -p tsconfig.json",
 		"docs": "typedoc --options typedoc.json",

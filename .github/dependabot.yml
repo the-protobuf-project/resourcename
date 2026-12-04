@@ -1,4 +1,5 @@
 version: 2
+# Dependabot PRs are not auto-merged; walle routes them to Infra & Devops and a person merges after CI is green.
 updates:
   - package-ecosystem: "bun"
     directories:
@@ -7,10 +8,28 @@ updates:
       - "/typescript/examples"
     schedule:
       interval: "weekly"
+    labels:
+      - "dependencies"
+    groups:
+      bun-minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
   - package-ecosystem: "gomod"
     directory: "/"
     schedule:
       interval: "weekly"
+    labels:
+      - "dependencies"
+    groups:
+      gomod-minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
   - package-ecosystem: "cargo"
     directories:
       - "/"
@@ -18,13 +37,40 @@ updates:
       - "/rust/macros"
     schedule:
       interval: "weekly"
+    labels:
+      - "dependencies"
+    groups:
+      cargo-minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
   - package-ecosystem: "pip"
     directories:
       - "/"
       - "/python"
     schedule:
       interval: "weekly"
+    labels:
+      - "dependencies"
+    groups:
+      pip-minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
   - package-ecosystem: "swift"
     directory: "/"
     schedule:
       interval: "weekly"
+    labels:
+      - "dependencies"
+    groups:
+      swift-minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"

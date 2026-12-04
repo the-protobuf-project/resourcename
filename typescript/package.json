@@ -2,6 +2,7 @@
 	"name": "@the-protobuf-project/resourcename",
 	"version": "1.0.0",
 	"description": "Google-style resource name templates with `{placeholder}` segments, `Device.Resource.Parse` / `Generate`, stage-3 `@resourceName` decorator, and shared console logging — TypeScript for Node, Bun, and browser.",
+	"license": "Apache-2.0",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/the-protobuf-project/resourcename.git",
@@ -31,7 +32,9 @@
 	},
 	"files": [
 		"dist",
-		"README.md"
+		"README.md",
+		"LICENSE",
+		"NOTICE"
 	],
 	"publishConfig": {
 		"registry": "https://npm.pkg.github.com"
@@ -43,6 +46,7 @@
 	"scripts": {
 		"prebuild": "rm -rf dist",
 		"build": "tsc -p tsconfig.build.json",
+		"prepack": "cp ../LICENSE ../NOTICE .",
 		"prepublishOnly": "npm run build",
 		"check": "tsc --noEmit -p tsconfig.json",
 		"docs": "typedoc --options typedoc.json",

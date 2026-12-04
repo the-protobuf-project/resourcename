@@ -3,6 +3,7 @@ name = "resourcename"
 version = "0.1.0"
 description = "Google-style resource name templates with `{placeholder}` segments, parse/generate, and a `@resourcename` class decorator."
 readme = "README.md"
+license = "Apache-2.0"
 requires-python = ">=3.9"
 dependencies = []
 keywords = ["resource-name", "google", "api", "routing", "template"]

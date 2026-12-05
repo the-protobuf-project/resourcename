@@ -1,6 +1,6 @@
 {
 	"name": "@the-protobuf-project/resourcename",
-	"version": "1.0.0",
+	"version": "0.1.0",
 	"description": "Google-style resource name templates with `{placeholder}` segments, `Device.Resource.Parse` / `Generate`, stage-3 `@resourceName` decorator, and shared console logging — TypeScript for Node, Bun, and browser.",
 	"license": "Apache-2.0",
 	"repository": {
